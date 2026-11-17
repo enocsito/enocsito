@@ -33,7 +33,7 @@ interfaces for a multi-tenant WhatsApp customer support platform.
 
 **Programming Languages**
 
-![Languages](https://skillicons.dev/icons?i=python,cpp,ts,js,kotlin,java)
+![Languages](https://skillicons.dev/icons?i=python,cpp,ts,js,kotlin)
 
 **Frameworks & Libraries**
 
