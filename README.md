@@ -61,6 +61,36 @@ under time and memory constraints.
 
 ## Featured Projects
 
+### BinaryGlove — Wearable Braille Keyboard with On-Device TinyML
+
+Standalone assistive-technology Braille wearable on ESP32-S3 functioning
+as a Bluetooth LE (HID) keyboard with an on-device int8-quantized neural
+language model (375K parameters, 403.7 KB Flash, 30.76 ms mean latency),
+persistent SPIFFS user learning, adaptive 12-channel capacitive touch
+sensing, and offline Spanish I2S speech synthesis (eSpeak NG). Reduced
+capacitive touches by 52.9% (68.3% keystroke savings) and increased
+typing speed 2.80× on real hardware.
+
+**Technologies:** Python, PyTorch, C++, ESP32-S3, BLE HID, I2S, SPIFFS.
+
+[View repository](https://github.com/enocsito/BinaryGlove)
+
+### nPCs — Amateur Sports League Management Platform
+
+Collaborative full-stack Software Engineering project for managing
+amateur sports leagues, covering seasons, team rosters, match
+scheduling, referee match control, standings, player statistics,
+payment verification, galleries, and reports across role-based modules.
+Contributed primarily to backend development and technical
+documentation.
+
+**Technologies:** TypeScript, NestJS, Prisma, PostgreSQL, Next.js, React, Tailwind CSS, Vitest, Docker.
+
+[Frontend](https://github.com/CarlosCruz99/fe_boilerplate_is_2026_nPCs) ·
+[Backend](https://github.com/CarlosCruz99/be_boilerplate_is_2026_nPCs) ·
+[Live App](https://project-czgs9.vercel.app/login) ·
+[API Docs](https://be-boilerplate-is-2026-npcs.onrender.com/api/docs)
+
 ### Blind Digital Image Watermarking
 
 Academic team project implementing blind digital watermark embedding
